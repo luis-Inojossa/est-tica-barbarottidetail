@@ -1,0 +1,2517 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Barbarotti Car Detail — Estética Automotiva Premium em Ribeirão Preto</title>
+  <meta name="description"
+    content="Estética automotiva premium em Ribeirão Preto. Lavagem detalhada, vitrificação, cera, coating cerâmico e muito mais. Atendimento a domicílio. Fale com o Pedro!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --red: #e8192c;
+      --red-dark: #b5101e;
+      --red-glow: rgba(232, 25, 44, 0.25);
+      --black: #080808;
+      --black2: #111111;
+      --black3: #181818;
+      --card-bg: #131313;
+      --border: rgba(255, 255, 255, 0.07);
+      --border-red: rgba(232, 25, 44, 0.3);
+      --white: #ffffff;
+      --gray: #999999;
+      --gray2: #666666;
+      --silver: #c8c8c8;
+      --wpp: #25D366;
+      --wpp-dark: #1aab55;
+      --display: 'Barlow Condensed', sans-serif;
+      --body: 'DM Sans', sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── SCROLLBAR ── */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--black);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--red);
+      border-radius: 3px;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 0 2rem;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(8, 8, 8, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      transition: background 0.3s;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .nav-logo-icon {
+      width: 38px;
+      height: 38px;
+    }
+
+    .nav-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .nav-logo-text span:first-child {
+      font-family: var(--display);
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--white);
+    }
+
+    .nav-logo-text span:last-child {
+      font-family: var(--display);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      color: var(--red);
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--gray);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 0.03em;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--wpp);
+      color: #fff !important;
+      padding: 9px 18px;
+      border-radius: 50px;
+      font-size: 13px !important;
+      font-weight: 500 !important;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: var(--wpp-dark) !important;
+      color: #fff !important;
+      transform: scale(1.03);
+    }
+
+    .nav-cta svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 68px;
+      left: 0;
+      right: 0;
+      background: rgba(8, 8, 8, 0.97);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      padding: 1.5rem 2rem 2rem;
+      border-bottom: 1px solid var(--border);
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      color: var(--gray);
+      text-decoration: none;
+      font-size: 16px;
+      padding: 0.4rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-menu .mob-wpp {
+      margin-top: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--wpp);
+      color: #fff;
+      padding: 13px;
+      border-radius: 50px;
+      font-weight: 500;
+      border-bottom: none !important;
+    }
+
+    /* ── HERO ── */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 68px 0 0;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(105deg, rgba(8, 8, 8, 0.97) 40%, rgba(8, 8, 8, 0.6) 100%),
+        url('https://images.unsplash.com/photo-1550355291-bbee04a92027?w=1800&q=80') center/cover no-repeat;
+    }
+
+    .hero-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(232, 25, 44, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(232, 25, 44, 0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: linear-gradient(to right, transparent, black 30%, black 70%, transparent);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 5rem 2rem 6rem;
+      width: 100%;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(232, 25, 44, 0.12);
+      border: 1px solid var(--border-red);
+      border-radius: 50px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #ff6b7a;
+      letter-spacing: 0.05em;
+      margin-bottom: 2rem;
+      animation: fadeDown 0.8s ease both;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: var(--red);
+      border-radius: 50%;
+      animation: pulse-dot 2s infinite;
+    }
+
+    @keyframes pulse-dot {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(0.7);
+      }
+    }
+
+    .hero-title {
+      font-family: var(--display);
+      font-size: clamp(56px, 9vw, 110px);
+      font-weight: 900;
+      line-height: 0.92;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.5rem;
+      animation: fadeUp 0.9s ease 0.1s both;
+    }
+
+    .hero-title .accent {
+      color: var(--red);
+      display: block;
+    }
+
+    .hero-sub {
+      font-size: 17px;
+      color: var(--gray);
+      max-width: 500px;
+      line-height: 1.65;
+      margin-bottom: 2.5rem;
+      font-weight: 300;
+      animation: fadeUp 0.9s ease 0.2s both;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      animation: fadeUp 0.9s ease 0.3s both;
+    }
+
+    .btn-wpp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--wpp);
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 28px;
+      border-radius: 50px;
+      font-size: 15px;
+      font-weight: 500;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+
+    .btn-wpp:hover {
+      background: var(--wpp-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-wpp svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--white);
+      text-decoration: none;
+      padding: 15px 28px;
+      border-radius: 50px;
+      font-size: 15px;
+      font-weight: 400;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .btn-outline:hover {
+      border-color: rgba(255, 255, 255, 0.5);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      animation: fadeUp 0.9s ease 0.4s both;
+    }
+
+    .hero-stat {}
+
+    .hero-stat-num {
+      font-family: var(--display);
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1;
+    }
+
+    .hero-stat-num span {
+      color: var(--red);
+    }
+
+    .hero-stat-label {
+      font-size: 12px;
+      color: var(--gray);
+      margin-top: 3px;
+      letter-spacing: 0.04em;
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeDown {
+      from {
+        opacity: 0;
+        transform: translateY(-12px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ── SECTION BASE ── */
+    section {
+      padding: 6rem 2rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-family: var(--display);
+      font-size: clamp(36px, 5vw, 58px);
+      font-weight: 800;
+      line-height: 1.0;
+      letter-spacing: -0.01em;
+      margin-bottom: 1rem;
+    }
+
+    .section-sub {
+      font-size: 16px;
+      color: var(--gray);
+      max-width: 560px;
+      line-height: 1.65;
+      font-weight: 300;
+    }
+
+    /* ── VIDEO SECTION ── */
+    #video {
+      background: var(--black2);
+      padding: 5rem 2rem;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .video-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .video-text .section-sub {
+      max-width: 420px;
+    }
+
+    .video-wrapper {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #000;
+      aspect-ratio: 9/16;
+      max-width: 340px;
+      margin: 0 auto;
+      max-height: 600px;
+    }
+
+    .video-wrapper video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #000;
+      display: block;
+    }
+
+    .video-play-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .video-play-overlay:hover {
+      background: rgba(0, 0, 0, 0.1);
+    }
+
+    .play-btn {
+      width: 64px;
+      height: 64px;
+      background: rgba(232, 25, 44, 0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s, background 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .play-btn:hover {
+      transform: scale(1.1);
+      background: var(--red);
+    }
+
+    .play-btn svg {
+      width: 24px;
+      height: 24px;
+      margin-left: 4px;
+    }
+
+    .video-wrapper video:not([paused])+.video-play-overlay {
+      display: none;
+    }
+
+    .video-features {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .video-feat {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--silver);
+    }
+
+    .vf-icon {
+      width: 32px;
+      height: 32px;
+      background: rgba(232, 25, 44, 0.1);
+      border: 1px solid var(--border-red);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 14px;
+    }
+
+    /* ── PACKAGES ── */
+    #pacotes {
+      background: var(--black);
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 3rem;
+    }
+
+    .pkg-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.3s, transform 0.3s;
+      position: relative;
+    }
+
+    .pkg-card:hover {
+      border-color: rgba(232, 25, 44, 0.4);
+      transform: translateY(-4px);
+    }
+
+    .pkg-card.featured {
+      border-color: var(--red);
+      border-width: 1.5px;
+    }
+
+    .pkg-card-img {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.85);
+      transition: filter 0.3s;
+    }
+
+    .pkg-card:hover .pkg-card-img {
+      filter: brightness(1);
+    }
+
+    .pkg-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 50px;
+      background: rgba(8, 8, 8, 0.85);
+      border: 1px solid var(--border);
+      color: var(--silver);
+    }
+
+    .pkg-tag.tag-red {
+      background: var(--red);
+      border-color: var(--red);
+      color: #fff;
+    }
+
+    .pkg-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .pkg-name {
+      font-family: var(--display);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+      color: var(--white);
+    }
+
+    .pkg-desc {
+      font-size: 12.5px;
+      color: var(--gray);
+      line-height: 1.55;
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+
+    .pkg-includes {
+      list-style: none;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .pkg-includes li {
+      font-size: 12px;
+      color: var(--silver);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .pkg-includes li::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      background: var(--wpp);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .pkg-price {
+      font-family: var(--display);
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 1rem;
+      line-height: 1;
+    }
+
+    .pkg-price span {
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--gray);
+      font-family: var(--body);
+    }
+
+    .pkg-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(37, 211, 102, 0.1);
+      border: 1px solid rgba(37, 211, 102, 0.25);
+      color: var(--wpp);
+      text-decoration: none;
+      padding: 11px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .pkg-cta:hover {
+      background: var(--wpp);
+      color: #fff;
+      transform: scale(1.02);
+    }
+
+    .pkg-cta svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    .pkg-cta.featured-cta {
+      background: var(--red);
+      border-color: var(--red);
+      color: #fff;
+    }
+
+    .pkg-cta.featured-cta:hover {
+      background: var(--red-dark);
+    }
+
+    .packages-note {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 14px;
+      color: var(--gray2);
+    }
+
+    .packages-note a {
+      color: var(--wpp);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .packages-note a:hover {
+      text-decoration: underline;
+    }
+
+    /* ── ADICIONAIS ── */
+    #adicionais {
+      background: var(--black2);
+      border-top: 1px solid var(--border);
+    }
+
+    .add-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 3rem;
+    }
+
+    .add-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+
+    .add-card:hover {
+      border-color: rgba(232, 25, 44, 0.3);
+      transform: translateY(-3px);
+    }
+
+    .add-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      filter: brightness(0.8);
+      display: block;
+      transition: filter 0.3s;
+    }
+
+    .add-card:hover .add-img {
+      filter: brightness(0.95);
+    }
+
+    .add-body {
+      padding: 1.1rem;
+    }
+
+    .add-price-badge {
+      display: inline-block;
+      font-family: var(--display);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--red);
+      margin-bottom: 6px;
+    }
+
+    .add-name {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--white);
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .add-desc {
+      font-size: 12px;
+      color: var(--gray);
+      line-height: 1.5;
+    }
+
+    /* ── ANTES/DEPOIS ── */
+    #antesdepois {
+      background: var(--black);
+    }
+
+    .compare-main {
+      margin-top: 3rem;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      position: relative;
+      aspect-ratio: 16/7;
+      cursor: col-resize;
+      user-select: none;
+    }
+
+    .compare-label {
+      text-align: center;
+      margin-bottom: 1rem;
+      font-size: 13px;
+      color: var(--gray);
+    }
+
+    .compare-label strong {
+      color: var(--silver);
+    }
+
+    .compare-before,
+    .compare-after {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+
+    .compare-before img,
+    .compare-after img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+
+    .compare-after {
+      clip-path: inset(0 50% 0 0);
+    }
+
+    .compare-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: var(--white);
+      transform: translateX(-50%);
+      z-index: 10;
+      cursor: col-resize;
+    }
+
+    .compare-handle-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      background: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .compare-handle-btn svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .compare-tag {
+      position: absolute;
+      bottom: 16px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 50px;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .compare-tag.tag-before {
+      left: 16px;
+      color: var(--gray);
+    }
+
+    .compare-tag.tag-after {
+      right: 16px;
+      color: #7eff9e;
+    }
+
+    /* Galeria grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 1.5rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.02);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.85);
+      transition: filter 0.3s;
+    }
+
+    .gallery-item:hover img {
+      filter: brightness(1);
+    }
+
+    .gallery-badge {
+      position: absolute;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 50px;
+      bottom: 10px;
+    }
+
+    .gallery-badge.b {
+      left: 10px;
+      background: rgba(0, 0, 0, 0.7);
+      color: var(--gray);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .gallery-badge.a {
+      right: 10px;
+      background: rgba(37, 211, 102, 0.2);
+      color: #7eff9e;
+      border: 1px solid rgba(37, 211, 102, 0.3);
+    }
+
+    .gallery-service {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 2rem 12px 36px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--silver);
+    }
+
+    /* ── POR QUE NÓS ── */
+    #diferenciais {
+      background: var(--black2);
+      border-top: 1px solid var(--border);
+    }
+
+    .dif-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 3rem;
+    }
+
+    .dif-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      transition: border-color 0.3s;
+    }
+
+    .dif-card:hover {
+      border-color: rgba(232, 25, 44, 0.25);
+    }
+
+    .dif-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(232, 25, 44, 0.1);
+      border: 1px solid var(--border-red);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 1.1rem;
+    }
+
+    .dif-name {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .dif-desc {
+      font-size: 13px;
+      color: var(--gray);
+      line-height: 1.55;
+    }
+
+    /* ── COMO FUNCIONA ── */
+    #como {
+      background: var(--black);
+      border-top: 1px solid var(--border);
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      margin-top: 3.5rem;
+      position: relative;
+    }
+
+    .steps::before {
+      content: '';
+      position: absolute;
+      top: 28px;
+      left: calc(16.666% + 28px);
+      right: calc(16.666% + 28px);
+      height: 1px;
+      background: linear-gradient(to right, var(--red), transparent, var(--red));
+      opacity: 0.4;
+    }
+
+    .step {
+      text-align: center;
+      padding: 0 2rem;
+      position: relative;
+    }
+
+    .step-num {
+      width: 56px;
+      height: 56px;
+      background: var(--red);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--display);
+      font-size: 24px;
+      font-weight: 800;
+      color: #fff;
+      margin: 0 auto 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .step-title {
+      font-size: 17px;
+      font-weight: 500;
+      margin-bottom: 0.6rem;
+      color: var(--white);
+    }
+
+    .step-desc {
+      font-size: 13px;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    .steps-cta {
+      text-align: center;
+      margin-top: 3.5rem;
+    }
+
+    /* ── DEPOIMENTOS ── */
+    #depoimentos {
+      background: var(--black2);
+      border-top: 1px solid var(--border);
+    }
+
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 3rem;
+    }
+
+    .test-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      transition: border-color 0.3s;
+    }
+
+    .test-card:hover {
+      border-color: rgba(232, 25, 44, 0.2);
+    }
+
+    .stars {
+      color: #f5c542;
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 0.75rem;
+    }
+
+    .test-text {
+      font-size: 14px;
+      color: var(--silver);
+      line-height: 1.7;
+      margin-bottom: 1.25rem;
+      font-style: italic;
+    }
+
+    .test-author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .test-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--red);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--display);
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .test-name {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--white);
+    }
+
+    .test-service {
+      font-size: 11px;
+      color: var(--gray2);
+    }
+
+    /* ── FINAL CTA ── */
+    #cta-final {
+      background: var(--red);
+      padding: 6rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #cta-final::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    .cta-final-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-final-title {
+      font-family: var(--display);
+      font-size: clamp(42px, 7vw, 80px);
+      font-weight: 900;
+      line-height: 0.95;
+      color: #fff;
+      margin-bottom: 1rem;
+    }
+
+    .cta-final-sub {
+      font-size: 17px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 2.5rem;
+      font-weight: 300;
+    }
+
+    .cta-final-num {
+      display: block;
+      font-size: 22px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9);
+      margin-top: 1.5rem;
+      letter-spacing: 0.05em;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--black2);
+      border-top: 1px solid var(--border);
+      padding: 3rem 2rem 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-brand {}
+
+    .footer-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .footer-logo-text span:first-child {
+      font-family: var(--display);
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+    }
+
+    .footer-logo-text span:last-child {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      color: var(--red);
+      text-transform: uppercase;
+    }
+
+    .footer-desc {
+      font-size: 13px;
+      color: var(--gray2);
+      line-height: 1.65;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-h {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gray);
+      margin-bottom: 1.1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .footer-links a {
+      font-size: 14px;
+      color: var(--gray2);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--white);
+    }
+
+    .footer-contact {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--gray2);
+    }
+
+    .footer-contact li span:first-child {
+      color: var(--red);
+      font-size: 14px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 2rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--gray2);
+    }
+
+    /* ── FLOATING WPP ── */
+    .float-wpp {
+      position: fixed;
+      bottom: calc(28px + env(safe-area-inset-bottom));
+      right: 28px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .float-wpp-label {
+      background: var(--black2);
+      border: 1px solid var(--border);
+      color: var(--white);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(8px);
+      transition: opacity 0.25s, transform 0.25s;
+      pointer-events: none;
+    }
+
+    .float-wpp:hover .float-wpp-label {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .float-wpp-btn {
+      width: 58px;
+      height: 58px;
+      background: var(--wpp);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.45);
+      transition: transform 0.2s, box-shadow 0.2s;
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .float-wpp-btn::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 2px solid var(--wpp);
+      animation: pulse-ring 2.5s ease infinite;
+      opacity: 0;
+    }
+
+    .float-wpp-btn::after {
+      content: '';
+      position: absolute;
+      inset: -10px;
+      border-radius: 50%;
+      border: 2px solid var(--wpp);
+      animation: pulse-ring 2.5s ease 0.8s infinite;
+      opacity: 0;
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(0.9);
+        opacity: 0.5;
+      }
+
+      80%,
+      100% {
+        transform: scale(1.4);
+        opacity: 0;
+      }
+    }
+
+    .float-wpp:hover .float-wpp-btn {
+      transform: scale(1.1);
+      box-shadow: 0 8px 28px rgba(37, 211, 102, 0.6);
+    }
+
+    .float-wpp-btn svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    /* ── SCROLL REVEAL ── */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .js-reveal-ready .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .js-reveal-ready .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── TOUCH DEVICES — remove hover transforms que travam no mobile ── */
+    @media (hover: none) {
+      .pkg-card:hover {
+        transform: none;
+      }
+
+      .add-card:hover {
+        transform: none;
+      }
+
+      .gallery-item:hover {
+        transform: none;
+      }
+
+      .btn-wpp:hover {
+        transform: none;
+        box-shadow: none;
+      }
+
+      .nav-cta:hover {
+        transform: none;
+      }
+
+      .float-wpp:hover .float-wpp-btn {
+        transform: none;
+        box-shadow: none;
+      }
+
+      .pkg-cta:hover {
+        transform: none;
+      }
+    }
+
+    /* ── TABLET ── */
+    @media (max-width: 1100px) {
+      .packages-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .add-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .dif-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+
+      .video-inner {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .video-text {
+        order: 1;
+      }
+
+      .video-wrapper-wrap {
+        order: 2;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-inner>*:first-child {
+        grid-column: 1 / -1;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .test-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 680px) {
+
+      /* Layout */
+      section {
+        padding: 3.5rem 1.1rem;
+      }
+
+      nav {
+        padding: 0 1.1rem;
+      }
+
+      /* Hero */
+      .hero-content {
+        padding: 3.5rem 1.1rem 4rem;
+      }
+
+      .hero-title {
+        font-size: clamp(44px, 13vw, 68px);
+        line-height: 0.9;
+      }
+
+      .hero-sub {
+        font-size: 15px;
+      }
+
+      .hero-btns {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .hero-btns .btn-wpp,
+      .hero-btns .btn-outline {
+        width: 100%;
+        justify-content: center;
+        padding: 16px;
+        font-size: 15px;
+      }
+
+      .hero-stats {
+        gap: 1.2rem;
+        flex-wrap: wrap;
+      }
+
+      .hero-stat-num {
+        font-size: 28px;
+      }
+
+      /* Section titles */
+      .section-title {
+        font-size: clamp(30px, 9vw, 44px);
+      }
+
+      /* Video */
+      #video {
+        padding: 3rem 1.1rem;
+      }
+
+      .video-inner {
+        gap: 1.75rem;
+      }
+
+      .video-features {
+        gap: 0.75rem;
+      }
+
+      .video-text .btn-wpp {
+        width: 100%;
+        justify-content: center;
+      }
+
+      /* Packages */
+      .packages-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .pkg-card-img {
+        aspect-ratio: 16/7;
+      }
+
+      /* Adicionais */
+      .add-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .add-img {
+        aspect-ratio: 16/7;
+      }
+
+      /* Before/After */
+      .compare-main {
+        aspect-ratio: 4/3;
+      }
+
+      .compare-handle-btn {
+        width: 36px;
+        height: 36px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      /* Diferenciais */
+      .dif-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      /* Steps */
+      .steps {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .steps::before {
+        display: none;
+      }
+
+      .step {
+        padding: 0;
+      }
+
+      .steps-cta .btn-wpp {
+        width: 100%;
+        justify-content: center;
+      }
+
+      /* Depoimentos */
+      .test-grid {
+        grid-template-columns: 1fr;
+      }
+
+      /* CTA Final */
+      #cta-final {
+        padding: 4rem 1.25rem;
+      }
+
+      .cta-final-title {
+        font-size: clamp(36px, 11vw, 56px);
+      }
+
+      #cta-final .btn-wpp {
+        width: 100%;
+        justify-content: center;
+        font-size: 15px;
+      }
+
+      .cta-final-num {
+        font-size: 18px;
+      }
+
+      /* Footer */
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+      }
+
+      .footer-brand .btn-wpp {
+        width: 100%;
+        justify-content: center;
+      }
+
+      /* Float button */
+      .float-wpp-label {
+        display: none;
+      }
+
+      .float-wpp {
+        bottom: 20px;
+        right: 16px;
+      }
+
+      .float-wpp-btn {
+        width: 52px;
+        height: 52px;
+      }
+
+      .float-wpp-btn svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      /* Touch targets — mínimo 44px de altura */
+      .pkg-cta {
+        padding: 14px;
+        font-size: 14px;
+      }
+
+      .btn-wpp {
+        min-height: 50px;
+      }
+
+      .btn-outline {
+        min-height: 50px;
+      }
+
+      .nav-cta {
+        min-height: 44px;
+      }
+
+      .mobile-menu a {
+        padding: 0.75rem 0;
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <svg class="nav-logo-icon" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="19,2 36,10 36,28 19,36 2,28 2,10" fill="none" stroke="#e8192c" stroke-width="1.5" />
+        <polygon points="19,6 32,12 32,26 19,32 6,26 6,12" fill="none" stroke="rgba(232,25,44,0.3)" stroke-width="1" />
+        <path d="M9 22 Q19 14 29 22" stroke="#c8c8c8" stroke-width="1.5" fill="none" stroke-linecap="round" />
+        <circle cx="19" cy="19" r="3" fill="#e8192c" />
+      </svg>
+      <div class="nav-logo-text">
+        <span>BARBAROTTI</span>
+        <span>Car Detail</span>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#video">Processo</a></li>
+      <li><a href="#pacotes">Pacotes</a></li>
+      <li><a href="#adicionais">Serviços</a></li>
+      <li><a href="#antesdepois">Resultados</a></li>
+      <li><a href="#como">Como Funciona</a></li>
+    </ul>
+
+    <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Vi%20seu%20site%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Barbarotti%20Car%20Detail."
+      class="nav-cta" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg>
+      Chamar no WhatsApp
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#video" onclick="closeMobile()">Processo</a>
+    <a href="#pacotes" onclick="closeMobile()">Pacotes</a>
+    <a href="#adicionais" onclick="closeMobile()">Serviços Adicionais</a>
+    <a href="#antesdepois" onclick="closeMobile()">Resultados</a>
+    <a href="#como" onclick="closeMobile()">Como Funciona</a>
+    <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Vi%20seu%20site%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Barbarotti%20Car%20Detail."
+      class="mob-wpp" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="white" width="18" height="18">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg>
+      Chamar no WhatsApp
+    </a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">📍 Ribeirão Preto, SP &nbsp;·&nbsp; Atendimento a domicílio disponível</div>
+      <h1 class="hero-title">
+        SEU CARRO MERECE<br>
+        <span class="accent">O MELHOR<br>
+        TRATAMENTO</span>
+      </h1>
+      <p class="hero-sub">Estética automotiva premium com padrão de excelência em todos os serviços. Lavagem detalhada,
+        vitrificação, cera e muito mais.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Vi%20seu%20site%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Barbarotti%20Car%20Detail."
+          class="btn-wpp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="white">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Falar com o Pedro no WhatsApp
+        </a>
+        <a href="#pacotes" class="btn-outline">Ver nossos pacotes ↓</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">+200<span>🚗</span></div>
+          <div class="hero-stat-label">Carros atendidos</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">5.0<span>⭐</span></div>
+          <div class="hero-stat-label">Avaliação média</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">4<span>✦</span></div>
+          <div class="hero-stat-label">Pacotes personalizáveis</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">🏠</div>
+          <div class="hero-stat-label">Atendimento a domicílio</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section id="video">
+    <div class="video-inner">
+      <div class="video-text">
+        <div class="section-label">Nosso processo</div>
+        <h2 class="section-title">Veja o cuidado em cada detalhe</h2>
+        <p class="section-sub" style="margin-top:0.75rem;">Cada serviço é executado com técnica, atenção e produtos de
+          alta performance. Assista e veja como trabalhamos.</p>
+        <div class="video-features">
+          <div class="video-feat">
+            <div class="vf-icon">🔬</div> Produtos profissionais de alta performance
+          </div>
+          <div class="video-feat">
+            <div class="vf-icon">👨‍🔧</div> Técnica especializada em cada etapa
+          </div>
+          <div class="video-feat">
+            <div class="vf-icon">✨</div> Resultado visível e duradouro
+          </div>
+          <div class="video-feat">
+            <div class="vf-icon">🏠</div> Atendemos no local, a domicílio ou busca e entrega
+          </div>
+        </div>
+        <div style="margin-top:2rem;">
+          <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Vi%20o%20v%C3%ADdeo%20no%20site%20e%20quero%20agendar%20um%20servi%C3%A7o!"
+            class="btn-wpp" target="_blank" rel="noopener" style="display:inline-flex;">
+            <svg viewBox="0 0 24 24" fill="white" style="width:18px;height:18px">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Quero agendar agora
+          </a>
+        </div>
+      </div>
+
+      <div class="video-wrapper-wrap">
+        <div class="video-wrapper" id="videoWrapper">
+          <video id="mainVideo" muted autoplay loop playsinline preload="metadata">
+            <source src="barbarotti-video.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo HTML5.
+          </video>
+          <div class="video-play-overlay" id="videoOverlay">
+            <button class="play-btn" id="playBtn" aria-label="Reproduzir vídeo">
+              <svg viewBox="0 0 24 24" fill="white">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- PACOTES -->
+  <section id="pacotes">
+    <div class="container">
+      <div class="section-label reveal">Pacotes personalizáveis</div>
+      <h2 class="section-title reveal">Escolha o melhor pacote<br>para o seu carro</h2>
+      <p class="section-sub reveal" style="margin-top:0.75rem;">A qualidade nunca muda. O que muda são os acréscimos e o
+        nível de proteção que você quer.</p>
+
+      <div class="packages-grid">
+
+        <!-- Pacote 1 -->
+        <div class="pkg-card reveal">
+          <img class="pkg-card-img" src="Lavagem1.jpeg"
+            alt="Lavagem detalhada resultado" loading="lazy">
+          <span class="pkg-tag">Mais popular</span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">Lavagem Detalhada + Revitalização</h3>
+            <p class="pkg-desc">Limpeza completa interna e externa com cuidado técnico. Revitalização profunda de todos
+              os plásticos externos. Seu carro limpo, cheiroso e renovado.</p>
+            <ul class="pkg-includes">
+              <li>Limpeza interna completa</li>
+              <li>Lavagem externa detalhada</li>
+              <li>Revitalização de plásticos externos</li>
+            </ul>
+            <div class="pkg-price">R$ 70 <span>/ serviço</span></div>
+            <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Tenho%20interesse%20no%20Pacote%20Lavagem%20Detalhada%20%2B%20Revitaliza%C3%A7%C3%A3o%20de%20Pl%C3%A1sticos%20(R%2470).%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F"
+              class="pkg-cta" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Quero esse pacote
+            </a>
+          </div>
+        </div>
+
+        <!-- Pacote 2 -->
+        <div class="pkg-card reveal" style="transition-delay:0.1s">
+          <img class="pkg-card-img" src="Lavagem2.jpeg"
+            alt="Lavagem com cera líquida" loading="lazy">
+          <span class="pkg-tag">Custo-benefício</span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">Lavagem Detalhada + Cera Líquida</h3>
+            <p class="pkg-desc">Tudo do pacote anterior, mais cera líquida de alta performance para acabamento impecável
+              e proteção da pintura por algumas semanas. Brilho de vitrine!</p>
+            <ul class="pkg-includes">
+              <li>Limpeza interna completa</li>
+              <li>Lavagem externa detalhada</li>
+              <li>Revitalização de plásticos externos</li>
+              <li>Cera líquida de alta performance</li>
+            </ul>
+            <div class="pkg-price">R$ 80 <span>/ serviço</span></div>
+            <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Tenho%20interesse%20no%20Pacote%20Lavagem%20Detalhada%20%2B%20Cera%20L%C3%ADquida%20(R%2480).%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F"
+              class="pkg-cta" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Quero esse pacote
+            </a>
+          </div>
+        </div>
+
+        <!-- Pacote 3 -->
+        <div class="pkg-card reveal" style="transition-delay:0.2s">
+          <img class="pkg-card-img" src="Lavagem3.jpeg"
+            alt="Cera em pasta premium" loading="lazy">
+          <span class="pkg-tag">Proteção extra</span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">Lavagem Detalhada + Cera em Pasta Premium</h3>
+            <p class="pkg-desc">Cera em pasta premium que cria camada protetora densa, intensificando o reflexo e
+              protegendo contra sol, chuva e poluição por meses. Visual de concessionária.</p>
+            <ul class="pkg-includes">
+              <li>Limpeza interna completa</li>
+              <li>Lavagem externa detalhada</li>
+              <li>Revitalização de plásticos externos</li>
+              <li>Cera em pasta premium (proteção por meses)</li>
+            </ul>
+            <div class="pkg-price">R$ 110 <span>/ serviço</span></div>
+            <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Tenho%20interesse%20no%20Pacote%20com%20Cera%20em%20Pasta%20Premium%20(R%24110).%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F"
+              class="pkg-cta" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Quero esse pacote
+            </a>
+          </div>
+        </div>
+
+        <!-- Pacote 4 - Featured -->
+        <div class="pkg-card featured reveal" style="transition-delay:0.3s">
+          <img class="pkg-card-img" src="Lavagem4.jpeg"
+            alt="Coating cerâmico vitrificador" loading="lazy">
+          <span class="pkg-tag tag-red">⭐ Proteção máxima</span>
+          <div class="pkg-body">
+            <h3 class="pkg-name">Lavagem Detalhada + Coating Cerâmico</h3>
+            <p class="pkg-desc">O mais completo. Vitrificador cria película avançada que intensifica o brilho, realça a
+              profundidade da pintura e oferece até 1 ano de proteção total.</p>
+            <ul class="pkg-includes">
+              <li>Limpeza interna completa</li>
+              <li>Lavagem externa detalhada</li>
+              <li>Revitalização de plásticos externos</li>
+              <li>Coating cerâmico (até 1 ano de proteção)</li>
+            </ul>
+            <div class="pkg-price">R$ 130 <span>/ serviço</span></div>
+            <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Tenho%20interesse%20no%20Pacote%20com%20Coating%20Cer%C3%A2mico%20%2F%20Vitrifica%C3%A7%C3%A3o%20(R%24130).%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F"
+              class="pkg-cta featured-cta" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Quero proteção máxima
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="packages-note reveal">💬 Pacotes personalizáveis. Dúvidas? <a
+          href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Quero%20montar%20um%20combo%20personalizado%20para%20o%20meu%20carro.%20Pode%20me%20ajudar%3F"
+          target="_blank" rel="noopener">Fale diretamente com o Pedro</a> e monte o combo ideal para o seu carro.</p>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS ADICIONAIS -->
+  <section id="adicionais">
+    <div class="container">
+      <div class="section-label reveal">Serviços extras</div>
+      <h2 class="section-title reveal">Serviços Adicionais</h2>
+      <p class="section-sub reveal" style="margin-top:0.75rem;">Combine com qualquer pacote para um cuidado ainda mais
+        completo.</p>
+
+      <div class="add-grid">
+
+        <div class="add-card reveal">
+          <img class="add-img" src="Descontaminação da Pintura.jpeg"
+            alt="Descontaminação da pintura" loading="lazy">
+          <div class="add-body">
+            <div class="add-price-badge">R$ 90</div>
+            <div class="add-name">Descontaminação da Pintura</div>
+            <div class="add-desc">Remove partículas metálicas, manchas de chuva ácida e impurezas invisíveis. Preparação
+              ideal antes da vitrificação ou cera premium.</div>
+          </div>
+        </div>
+
+        <div class="add-card reveal" style="transition-delay:0.1s">
+          <img class="add-img" src="Descontaminação e Cristalização dos Vidros.jpeg"
+            alt="Cristalização de vidros" loading="lazy">
+          <div class="add-body">
+            <div class="add-price-badge">R$ 50</div>
+            <div class="add-name">Descontaminação e Cristalização dos Vidros</div>
+            <div class="add-desc">Efeito hidrorrepelente — a água desliza com facilidade. Visibilidade perfeita mesmo
+              sob chuva intensa. Proteção de 6 meses a 1 ano.</div>
+          </div>
+        </div>
+
+        <div class="add-card reveal" style="transition-delay:0.2s">
+          <img class="add-img" src="impeza e Hidratação dos Bancos de Couro.jpeg"
+            alt="Limpeza de bancos de couro" loading="lazy">
+          <div class="add-body">
+            <div class="add-price-badge">R$ 90</div>
+            <div class="add-name">Limpeza e Hidratação de Bancos de Couro</div>
+            <div class="add-desc">Descontaminação + hidratante premium específico para couro automotivo. Devolve maciez
+              e aroma de carro novo.</div>
+          </div>
+        </div>
+
+        <div class="add-card reveal" style="transition-delay:0.3s">
+          <img class="add-img" src="Pintura de rodas de aço (preto fosco).jpeg"
+            alt="Pintura de rodas de aço" loading="lazy">
+          <div class="add-body">
+            <div class="add-price-badge">R$ 100 <span
+                style="font-size:11px;font-family:var(--body);font-weight:400;color:var(--gray)">/eixo</span></div>
+            <div class="add-name">Pintura de Rodas de Aço (Preto Fosco)</div>
+            <div class="add-desc">Lixamento completo, remoção de ferrugem e acabamento em preto fosco. Visual moderno e
+              resistente, com proteção contra novas oxidações.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+        <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20adicionais%20da%20Barbarotti%20Car%20Detail."
+          class="btn-wpp" target="_blank" rel="noopener" style="display:inline-flex;">
+          <svg viewBox="0 0 24 24" fill="white" style="width:18px;height:18px">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Perguntar sobre serviços adicionais
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANTES E DEPOIS -->
+  <section id="antesdepois">
+    <div class="container">
+      <div class="section-label reveal">Prova visual</div>
+      <h2 class="section-title reveal">Resultados que falam<br>por si sós</h2>
+      <p class="section-sub reveal" style="margin-top:0.75rem;">Arraste o divisor para comparar. Cada detalhe importa.
+      </p>
+
+      <!-- DRAG COMPARE -->
+      <p class="compare-label reveal"><strong>Arraste</strong> o divisor para ver a transformação</p>
+      <div class="compare-main reveal" id="compareSlider">
+        <div class="compare-before">
+          <img src="depois(caminhao).jpeg" alt="Antes do serviço">
+        </div>
+        <div class="compare-after" id="compareAfter">
+          <img src="antes(caminhao).jpeg" alt="Depois do serviço">
+        </div>
+        <div class="compare-handle" id="compareHandle">
+          <div class="compare-handle-btn">
+            <svg viewBox="0 0 24 24" fill="#111">
+              <path d="M8 5l-5 7 5 7M16 5l5 7-5 7" />
+              <line x1="3" y1="12" x2="21" y2="12" stroke="#111" stroke-width="2" />
+            </svg>
+          </div>
+        </div>
+        <span class="compare-tag tag-before">Antes</span>
+        <span class="compare-tag tag-after">Depois</span>
+      </div>
+
+      <!-- GALERIA GRID -->
+      <div class="gallery-grid" style="margin-top:1.5rem">
+
+        <div class="gallery-item reveal">
+          <img src="Corollasujo.png" alt="Roda antes"
+            loading="lazy">
+          <div class="gallery-service"></div>
+          <span class="gallery-badge b">Antes</span>
+        </div>
+
+        <div class="gallery-item reveal" style="transition-delay:0.1s">
+          <img src="Corolladurante.jpeg"
+            alt="Carro depois vitrificação" loading="lazy">
+          <div class="gallery-service"></div>
+          <span class="gallery-badge a" style="background:rgba(255,140,0,0.25);color:#fff;border-color:rgba(255,140,0,0.4)">Durante</span>
+        </div>
+
+        <div class="gallery-item reveal" style="transition-delay:0.2s">
+          <img src="Corolladepois.jpeg" alt="Interior depois"
+            loading="lazy">
+          <div class="gallery-service"></div>
+          <span class="gallery-badge a">Depois</span>
+        </div>
+
+      </div>
+
+      <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+        <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Vi%20os%20resultados%20no%20site%20e%20quero%20agendar%20um%20servi%C3%A7o%20para%20o%20meu%20carro!"
+          class="btn-wpp" target="_blank" rel="noopener" style="display:inline-flex;">
+          <svg viewBox="0 0 24 24" fill="white" style="width:18px;height:18px">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Quero um resultado assim — chamar o Pedro
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="diferenciais">
+    <div class="container">
+      <div class="section-label reveal">Por que nos escolher</div>
+      <h2 class="section-title reveal">O que torna a Barbarotti<br>diferente</h2>
+      <div class="dif-grid">
+        <div class="dif-card reveal">
+          <div class="dif-icon">🏆</div>
+          <div class="dif-name">Qualidade garantida</div>
+          <div class="dif-desc">Padrão de excelência em todos os serviços, do mais simples ao mais completo. A qualidade
+            nunca muda.</div>
+        </div>
+        <div class="dif-card reveal" style="transition-delay:0.1s">
+          <div class="dif-icon">🏠</div>
+          <div class="dif-name">No seu conforto</div>
+          <div class="dif-desc">Atendemos na sua casa, no seu trabalho ou com sistema de busca e entrega. Você não
+            precisa sair de onde está.</div>
+        </div>
+        <div class="dif-card reveal" style="transition-delay:0.2s">
+          <div class="dif-icon">🔬</div>
+          <div class="dif-name">Produtos premium</div>
+          <div class="dif-desc">Utilizamos apenas produtos de alta performance e marcas reconhecidas no mercado de
+            estética automotiva.</div>
+        </div>
+        <div class="dif-card reveal" style="transition-delay:0.1s">
+          <div class="dif-icon">👨‍🔧</div>
+          <div class="dif-name">Cuidado técnico</div>
+          <div class="dif-desc">Cada etapa executada com precisão e atenção aos detalhes. Não é só lavar — é cuidar do
+            seu patrimônio.</div>
+        </div>
+        <div class="dif-card reveal" style="transition-delay:0.2s">
+          <div class="dif-icon">📍</div>
+          <div class="dif-name">Referência em Ribeirão</div>
+          <div class="dif-desc">Localizado em Ribeirão Preto, SP. Atendemos toda a cidade e região com pontualidade e
+            comprometimento.</div>
+        </div>
+        <div class="dif-card reveal" style="transition-delay:0.3s">
+          <div class="dif-icon">💬</div>
+          <div class="dif-name">Contato direto</div>
+          <div class="dif-desc">Fale diretamente com o Pedro, sem intermediários. Atendimento personalizado e resposta
+            rápida pelo WhatsApp.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como">
+    <div class="container">
+      <div class="section-label reveal" style="text-align:center">Simples assim</div>
+      <h2 class="section-title reveal" style="text-align:center">Como funciona?</h2>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">1</div>
+          <div class="step-title">Manda mensagem no WhatsApp</div>
+          <div class="step-desc">Conta qual serviço quer, ou pede uma indicação. O Pedro te responde rapidinho com as
+            melhores opções.</div>
+        </div>
+        <div class="step reveal" style="transition-delay:0.15s">
+          <div class="step-num">2</div>
+          <div class="step-title">Agendamos o horário</div>
+          <div class="step-desc">Escolhe se prefere levar o carro, receber o atendimento em casa ou usar o sistema de
+            busca e entrega.</div>
+        </div>
+        <div class="step reveal" style="transition-delay:0.3s">
+          <div class="step-num">3</div>
+          <div class="step-title">Carro impecável</div>
+          <div class="step-desc">Resultado premium com qualidade garantida. Seu carro sai de um jeito que você nunca
+            imaginou ser possível.</div>
+        </div>
+      </div>
+      <div class="steps-cta reveal">
+        <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Quero%20come%C3%A7ar%20agora%20e%20agendar%20um%20servi%C3%A7o%20para%20o%20meu%20carro!"
+          class="btn-wpp" target="_blank" rel="noopener" style="display:inline-flex;">
+          <svg viewBox="0 0 24 24" fill="white" style="width:20px;height:20px">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Começar agora — Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos">
+    <div class="container">
+      <div class="section-label reveal" style="text-align:center">Quem já confiou</div>
+      <h2 class="section-title reveal" style="text-align:center">O que nossos clientes dizem</h2>
+      <div class="test-grid">
+        <div class="test-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="test-text">"O Pedro é muito caprichoso! Levei meu carro para o pacote com coating cerâmico e ficou
+            impressionante. Nunca vi o carro tão brilhoso. Vale cada centavo."</p>
+          <div class="test-author">
+            <div class="test-avatar">RS</div>
+            <div>
+              <div class="test-name">Ricardo Santos</div>
+              <div class="test-service">Coating Cerâmico — R$ 130</div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card reveal" style="transition-delay:0.1s">
+          <div class="stars">★★★★★</div>
+          <p class="test-text">"Atendimento excelente! Ele foi até minha casa, fez o serviço completo e meu carro ficou
+            com cara de zero. Super recomendo a Barbarotti Car Detail."</p>
+          <div class="test-author">
+            <div class="test-avatar">MO</div>
+            <div>
+              <div class="test-name">Mariana Oliveira</div>
+              <div class="test-service">Lavagem Detalhada + Cera — R$ 80</div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card reveal" style="transition-delay:0.2s">
+          <div class="stars">★★★★★</div>
+          <p class="test-text">"Fiz a pintura das rodas de aço e ficou incrível! Antes estava horrível de ferrugem e
+            agora parece que coloquei rodas novas. Pedro é muito profissional."</p>
+          <div class="test-author">
+            <div class="test-avatar">GL</div>
+            <div>
+              <div class="test-name">Guilherme L.</div>
+              <div class="test-service">Pintura de Rodas — R$ 100/eixo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="cta-final">
+    <div class="cta-final-inner">
+      <h2 class="cta-final-title">SEU CARRO<br>ESTÁ ESPERANDO</h2>
+      <p class="cta-final-sub">Devolva o brilho e a proteção que seu veículo merece com o padrão de excelência da
+        Barbarotti.</p>
+      <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Vi%20seu%20site%20e%20quero%20agendar%20um%20servi%C3%A7o%20para%20o%20meu%20carro%20agora!"
+        class="btn-wpp" target="_blank" rel="noopener"
+        style="background:#fff;color:#111;display:inline-flex;font-size:16px;padding:16px 36px;">
+        <svg viewBox="0 0 24 24" fill="#25D366" style="width:22px;height:22px">
+          <path
+            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+        Chamar no WhatsApp Agora
+      </a>
+      <span class="cta-final-num">(16) 98810-5663</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo-text">
+          <span>BARBAROTTI</span>
+          <span>Car Detail</span>
+        </div>
+        <p class="footer-desc">Estética automotiva premium em Ribeirão Preto, SP. Lavagens, vitrificação, cera e
+          serviços especializados com atendimento a domicílio.</p>
+        <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Vi%20seu%20site%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Barbarotti%20Car%20Detail."
+          class="btn-wpp" target="_blank" rel="noopener" style="display:inline-flex;font-size:13px;padding:10px 18px;">
+          <svg viewBox="0 0 24 24" fill="white" style="width:16px;height:16px">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Chamar no WhatsApp
+        </a>
+      </div>
+      <div>
+        <div class="footer-h">Navegação</div>
+        <ul class="footer-links">
+          <li><a href="#video">Nosso processo</a></li>
+          <li><a href="#pacotes">Pacotes</a></li>
+          <li><a href="#adicionais">Serviços adicionais</a></li>
+          <li><a href="#antesdepois">Antes e depois</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#como">Como funciona</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-h">Contato</div>
+        <ul class="footer-contact">
+          <li><span>📞</span><span>(16) 98810-5663</span></li>
+          <li><span>✉️</span><span><a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                data-cfemail="374752534558195556455556455843435e775e545b5842531954585a">[email&#160;protected]</a></span>
+          </li>
+          <li><span>📍</span><span>Rua João Vendrúsculo, 2520<br>Ribeirão Preto – SP</span></li>
+          <li><span>🏠</span><span>Atendimento a domicílio disponível</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Barbarotti Car Detail. Todos os direitos reservados.</span>
+      <span>Feito com ❤️ em Ribeirão Preto, SP</span>
+    </div>
+  </footer>
+
+  <!-- FLOATING WPP -->
+  <a href="https://wa.me/5516988105663?text=Ol%C3%A1%20Pedro!%20Vi%20seu%20site%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Barbarotti%20Car%20Detail."
+    class="float-wpp" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+    <span class="float-wpp-label">Falar com o Pedro agora →</span>
+    <div class="float-wpp-btn">
+      <svg viewBox="0 0 24 24" fill="white">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg>
+    </div>
+  </a>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script>
+    // Hamburger menu
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+    });
+    function closeMobile() {
+      mobileMenu.classList.remove('open');
+    }
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+        mobileMenu.classList.remove('open');
+      }
+    });
+
+    // Video play — works on both desktop and mobile
+    const video = document.getElementById('mainVideo');
+    const overlay = document.getElementById('videoOverlay');
+    const playBtn = document.getElementById('playBtn');
+
+    function showOverlay() {
+      overlay.style.opacity = '1';
+      overlay.style.pointerEvents = 'auto';
+    }
+    function hideOverlay() {
+      overlay.style.opacity = '0';
+      overlay.style.pointerEvents = 'none';
+    }
+
+    function togglePlay() {
+      if (video.paused) {
+        video.play().then(hideOverlay).catch(showOverlay);
+      } else {
+        video.pause();
+        showOverlay();
+      }
+    }
+
+    playBtn.addEventListener('click', (e) => { e.stopPropagation(); togglePlay(); });
+    overlay.addEventListener('click', togglePlay);
+    video.addEventListener('ended', showOverlay);
+
+    // Try autoplay muted (works on mobile)
+    video.muted = true;
+    video.play().then(hideOverlay).catch(showOverlay);
+
+    // Compare slider — desktop + touch
+    const slider = document.getElementById('compareSlider');
+    const after = document.getElementById('compareAfter');
+    const handle = document.getElementById('compareHandle');
+    let dragging = false;
+
+    function setPos(clientX) {
+      const rect = slider.getBoundingClientRect();
+      const pct = Math.max(0.02, Math.min(0.98, (clientX - rect.left) / rect.width));
+      after.style.clipPath = `inset(0 ${((1 - pct) * 100).toFixed(1)}% 0 0)`;
+      handle.style.left = (pct * 100).toFixed(1) + '%';
+    }
+
+    // Mouse
+    slider.addEventListener('mousedown', (e) => { dragging = true; setPos(e.clientX); e.preventDefault(); });
+    window.addEventListener('mousemove', (e) => { if (dragging) setPos(e.clientX); });
+    window.addEventListener('mouseup', () => { dragging = false; });
+
+    // Touch
+    slider.addEventListener('touchstart', (e) => { dragging = true; setPos(e.touches[0].clientX); }, { passive: true });
+    window.addEventListener('touchmove', (e) => { if (dragging) setPos(e.touches[0].clientX); }, { passive: true });
+    window.addEventListener('touchend', () => { dragging = false; });
+
+    // Scroll reveal — seguro: conteudo visivel por padrao, animacao so ativa se observer funcionar
+    (function () {
+      if (!('IntersectionObserver' in window)) return;
+      // Testa se o observer realmente funciona (falha em alguns webviews/iframes)
+      var ready = false;
+      var testEl = document.createElement('div');
+      testEl.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;';
+      document.body.appendChild(testEl);
+      var testObs = new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) {
+          ready = true;
+          document.body.classList.add('js-reveal-ready');
+          var reveals = document.querySelectorAll('.reveal');
+          var obs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+          reveals.forEach(function (el) { obs.observe(el); });
+        }
+        testObs.disconnect();
+        if (document.body.contains(testEl)) document.body.removeChild(testEl);
+      });
+      testObs.observe(testEl);
+      // Fallback: se em 500ms o observer nao disparou, nao ativa as animacoes
+      setTimeout(function () {
+        if (!ready) {
+          testObs.disconnect();
+          if (document.body.contains(testEl)) document.body.removeChild(testEl);
+        }
+      }, 500);
+    })();
+  </script>
+</body>
+
+</html>
